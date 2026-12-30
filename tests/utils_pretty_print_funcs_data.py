@@ -32847,11 +32847,17 @@ def shareaccess_data():
 
 def systeminformationclass_data():
     return [
-        ("0", "FILE_SUPERSEDE"),
-        ("1", "FILE_OPEN"),
-        ("2", "FILE_CREATE"),
-        ("3", "FILE_OPEN_IF"),
-        ("4", "FILE_OVERWRITE"),
+        ("0", "SystemBasicInformation"),
+        ("1", "SystemProcessorInformation"),
+        ("2", "SystemPerformanceInformation"),
+        ("3", "SystemTimeOfDayInformation"),
+        ("4", "SystemPathInformation"),
+        ("5", "SystemProcessInformation"),
+        ("11", "SystemModuleInformation"),
+        ("35", "SystemKernelDebuggerInformation"),
+        ("76", "SystemFirmwareTableInformation"),
+        ("103", "SystemCodeIntegrityInformation"),
+        ("99999", None),
     ]
 
 

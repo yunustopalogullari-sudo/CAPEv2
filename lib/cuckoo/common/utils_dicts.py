@@ -192,12 +192,29 @@ def CreateDispositionDict():
 
 def SystemInformationClassDict():
     return {
-        0: "FILE_SUPERSEDE",
-        1: "FILE_OPEN",
-        2: "FILE_CREATE",
-        3: "FILE_OPEN_IF",
-        4: "FILE_OVERWRITE",
-        5: "FILE_OVERWRITE_IF",
+        0: "SystemBasicInformation",
+        1: "SystemProcessorInformation",
+        2: "SystemPerformanceInformation",
+        3: "SystemTimeOfDayInformation",
+        4: "SystemPathInformation",
+        5: "SystemProcessInformation",
+        6: "SystemCallCountInformation",
+        7: "SystemDeviceInformation",
+        8: "SystemProcessorPerformanceInformation",
+        9: "SystemFlagsInformation",
+        10: "SystemCallTimeInformation",
+        11: "SystemModuleInformation",
+        16: "SystemHandleInformation",
+        23: "SystemInterruptInformation",
+        33: "SystemExceptionInformation",
+        35: "SystemKernelDebuggerInformation",
+        37: "SystemRegistryQuotaInformation",
+        45: "SystemLookasideInformation",
+        57: "SystemExtendedProcessInformation",
+        64: "SystemExtendedHandleInformation",
+        76: "SystemFirmwareTableInformation",
+        77: "SystemModuleInformationEx",
+        103: "SystemCodeIntegrityInformation",
     }
 
 
